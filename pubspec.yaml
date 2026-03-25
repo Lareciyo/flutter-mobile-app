@@ -1,10 +1,10 @@
 name: flutter_mobile_app
 description: A new Flutter project for the Stretch Challenge.
-publish_to: 'none'
+publish_to: "none"
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
@@ -22,6 +22,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
 
-  # CRITICAL: This links your photo to the code
+  # 1. Standard Assets
   assets:
     - assets/images/profile_pic.jpg
+
+
+  
